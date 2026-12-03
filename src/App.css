@@ -1,0 +1,39 @@
+
+.catalog-items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.catalog-items > div {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.catalog-items > div:hover {
+    transform: translateY(-5px);
+}
+
+.catalog-items h2 {
+    color: #222;
+}
+
+.catalog-items p {
+    color: #666;
+}
+
+.catalog-items p:last-child {
+    color: #e63946;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .catalog-items {
+        grid-template-columns: 1fr;
+    }
+}
